@@ -1,0 +1,8 @@
+/* Licensed Satoshi Variable WOFF2 distributed by Fontshare. */
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/Satoshi-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+}

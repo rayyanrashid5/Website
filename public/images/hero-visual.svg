@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="840" viewBox="0 0 1000 840">
+<defs><radialGradient id="orb"><stop stop-color="#76505f"/><stop offset=".58" stop-color="#401827"/><stop offset="1" stop-color="#260f19"/></radialGradient><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.1" fill="#ac899a" opacity=".7"/></pattern></defs>
+<ellipse cx="500" cy="420" rx="335" ry="340" fill="none" stroke="#ac899a" stroke-opacity=".42" stroke-width="2" transform="rotate(-22 500 420)"/><ellipse cx="500" cy="420" rx="245" ry="365" fill="none" stroke="#ac899a" stroke-opacity=".24" stroke-width="2" transform="rotate(31 500 420)"/>
+<circle cx="500" cy="420" r="260" fill="url(#orb)" stroke="#f0e7eb" stroke-opacity=".8" stroke-width="4"/><circle cx="500" cy="420" r="246" fill="url(#dots)" opacity=".3"/>
+<text x="500" y="390" fill="#f0e7eb" font-family="Arial,sans-serif" font-size="90" font-weight="900" text-anchor="middle" letter-spacing="-7">WbR.</text>
+<text x="500" y="450" fill="#ac899a" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" letter-spacing="7">DESIGN / DEVELOP</text>
+<g fill="#f0e7eb"><path d="M800 185l9 29 29 9-29 9-9 29-9-29-29-9 29-9z"/><circle cx="190" cy="620" r="10"/><circle cx="760" cy="650" r="6"/></g>
+<circle cx="790" cy="620" r="38" fill="none" stroke="#ac899a" stroke-width="2"/><circle cx="790" cy="620" r="25" fill="url(#dots)"/>
+<text x="180" y="215" fill="#ac899a" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">FIG. 001</text>
+</svg>

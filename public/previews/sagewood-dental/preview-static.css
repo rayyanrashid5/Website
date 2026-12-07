@@ -1,0 +1,12 @@
+.animate-pulse {
+  animation: none !important;
+}
+
+[class*="left-[-2%]"],
+[class*="-bottom-7"],
+[class*="w-max"] {
+  transform: none !important;
+  opacity: 1 !important;
+  animation: none !important;
+  transition: none !important;
+}

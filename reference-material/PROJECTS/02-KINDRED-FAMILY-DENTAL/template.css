@@ -1,0 +1,526 @@
+.kindred-template {
+  --bg: #f7f3eb;
+  --ink: #253a32;
+  --muted: #6f766e;
+  --accent: #b16a4a;
+  --line: #253a3224;
+  --card: #fcfaf5;
+  --panel: #e9e9dc;
+  --artbg: #e9e9dc;
+  --artink: #253a32;
+  --quote-bg: #e9e9dc;
+  --quote-ink: #253a32;
+  background: var(--bg);
+}
+
+.kindred-template .demo-banner {
+  padding: 8px 18px;
+  background: #e7e2d7;
+  color: #69675e;
+  font-size: 9px;
+  letter-spacing: .12em;
+}
+
+.kindred-template .wrap {
+  width: min(1210px, calc(100% - 72px));
+}
+
+.kindred-template .nav {
+  height: 82px;
+  border-color: #253a321c;
+}
+
+.kindred-template .brand {
+  gap: 12px;
+  font-size: 13px;
+  letter-spacing: .035em;
+}
+
+.kindred-template .brand-mark {
+  width: 35px;
+  height: 35px;
+  border: 1px solid #253a3250;
+  border-radius: 50%;
+  background: #e9e9dc;
+  color: var(--ink);
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+.kindred-template .navlinks {
+  gap: clamp(16px, 2.2vw, 31px);
+  color: #626c63;
+  font-size: 11px;
+}
+
+.kindred-template .navlinks a:not(.nav-cta):hover {
+  color: var(--accent);
+}
+
+.kindred-template .nav-cta,
+.kindred-template .btn {
+  min-height: 46px;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.kindred-template .nav-cta {
+  min-height: 40px;
+  padding-inline: 17px;
+}
+
+.kindred-template .btn:hover,
+.kindred-template .nav-cta:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  filter: none;
+}
+
+.kindred-template .hero {
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(44px, 6vw, 80px);
+  min-height: 590px;
+  padding: 69px 0 76px;
+}
+
+.kindred-template .eyebrow,
+.kindred-template .kicker {
+  color: var(--accent);
+  font-size: 9px;
+  letter-spacing: .16em;
+}
+
+.kindred-template .hero h1 {
+  max-width: 580px;
+  margin: 22px 0 22px;
+  font-size: clamp(53px, 5.5vw, 76px);
+  font-weight: 570;
+  line-height: 1.02;
+  letter-spacing: -.072em;
+  overflow-wrap: normal;
+}
+
+.kindred-template .hero h1 .hero-title-line,
+.kindred-template .hero h1 em {
+  display: block;
+  max-width: 100%;
+}
+
+.kindred-template .hero h1 em {
+  margin-top: .06em;
+  color: #687b65;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .96em;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -.075em;
+}
+
+.kindred-template .lead {
+  max-width: 430px;
+  color: #6a716a;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.kindred-template .hero-actions {
+  gap: 11px;
+  margin-top: 27px;
+}
+
+.kindred-template .hero-actions .btn {
+  padding-inline: 19px;
+}
+
+.kindred-template .hero-actions .btn.secondary {
+  border-color: #253a3238;
+  background: transparent;
+  color: var(--ink);
+}
+
+.kindred-template .hero-actions .btn.secondary:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.kindred-template .micro {
+  margin-top: 24px;
+  color: #747a72;
+  font-size: 9px;
+  letter-spacing: .08em;
+}
+
+.kindred-template .art {
+  height: 452px;
+  border: 1px solid #d6d7c8;
+  border-radius: 190px 190px 10px 10px;
+  background:
+    radial-gradient(ellipse at 50% 42%, #f5f2e7 0 34%, transparent 34.2%),
+    linear-gradient(155deg, #e5e7d8, #d9dece);
+}
+
+.kindred-template .art::before {
+  inset: 17px;
+  z-index: 0;
+  border: 1px solid #253a3225;
+  border-radius: 180px 180px 5px 5px;
+}
+
+.kindred-template .art::after {
+  top: 16%;
+  right: 16%;
+  z-index: 0;
+  width: 54px;
+  height: 54px;
+  border: 1px solid #b16a4a85;
+  border-radius: 50%;
+  box-shadow: 0 0 0 10px #b16a4a0d;
+}
+
+.kindred-template .family-illustration {
+  position: absolute;
+  z-index: 2;
+  top: 48%;
+  left: 50%;
+  width: min(76%, 350px);
+  height: auto;
+  overflow: visible;
+  transform: translate(-50%, -50%);
+}
+
+
+
+.kindred-template .art-label {
+  bottom: 31px;
+  left: 36px;
+  max-width: 60%;
+  font-size: 8px;
+  letter-spacing: .11em;
+}
+
+.kindred-template .art-number {
+  top: auto;
+  right: 36px;
+  bottom: 31px;
+  font-size: 8px;
+  letter-spacing: .09em;
+}
+
+.kindred-template .trust {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  padding: 20px 0;
+  border-color: #253a3225;
+}
+
+.kindred-template .trust div {
+  padding: 5px 12px;
+  border-right: 1px solid #253a3224;
+  color: #687168;
+  font-size: 9px;
+  letter-spacing: .08em;
+}
+
+.kindred-template .trust div:last-child {
+  border: 0;
+}
+
+.kindred-template .trust strong {
+  margin-bottom: 4px;
+  color: #687b65;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.kindred-template .section {
+  padding-block: 94px;
+}
+
+.kindred-template h2 {
+  max-width: 560px;
+  font-size: clamp(36px, 3.8vw, 52px);
+  font-weight: 570;
+  line-height: 1.05;
+  letter-spacing: -.06em;
+}
+
+.kindred-template .section-intro,
+.kindred-template .about-copy p,
+.kindred-template .contact-copy p {
+  color: #687068;
+  font-size: 12px;
+}
+
+.kindred-template .services {
+  gap: 15px;
+}
+
+.kindred-template .service {
+  min-height: 202px;
+  padding: 23px;
+  border: 1px solid #253a321c;
+  border-radius: 6px;
+  background: #fcfaf5;
+  box-shadow: none;
+}
+
+.kindred-template .service:hover {
+  transform: translateY(-4px);
+  border-color: #b16a4a62;
+  box-shadow: 0 16px 34px #253a320c;
+}
+
+.kindred-template .service-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 30px;
+  border-bottom: 1px solid #b16a4a80;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.kindred-template .service h3 {
+  margin-top: 37px;
+  font-size: 16px;
+}
+
+.kindred-template .service-arrow {
+  top: 25px;
+  right: 24px;
+  color: var(--accent);
+}
+
+.kindred-template .about {
+  grid-template-columns: .9fr 1.1fr;
+  gap: clamp(35px, 6vw, 74px);
+  padding: 42px;
+  border: 1px solid #253a3215;
+  border-radius: 8px;
+  background: #e9e9dc;
+}
+
+.kindred-template .portrait {
+  min-height: 350px;
+  border-radius: 4px;
+  background: #dbd9cc;
+}
+
+.kindred-template .portrait svg {
+  width: min(72%, 270px);
+}
+
+.kindred-template .quote {
+  margin-top: 82px;
+  padding: 66px 9%;
+  border: 1px solid #253a3215;
+  border-radius: 8px;
+  background: #e9e9dc;
+  box-shadow: none;
+}
+
+.kindred-template .quote-mark {
+  color: var(--accent);
+}
+
+.kindred-template .quote blockquote {
+  max-width: 720px;
+  font-size: clamp(25px, 2.8vw, 37px);
+}
+
+.kindred-template .contact {
+  gap: clamp(38px, 6vw, 78px);
+}
+
+.kindred-template .contact-details span {
+  color: var(--accent);
+}
+
+.kindred-template .form {
+  padding: 29px;
+  border-color: #253a321c;
+  border-radius: 6px;
+  background: #fcfaf5;
+  box-shadow: 0 16px 38px #253a3208;
+}
+
+.kindred-template .form input,
+.kindred-template .form select,
+.kindred-template .form textarea {
+  border-color: #253a3229;
+  border-radius: 2px;
+  background: #fffdf9;
+}
+
+.kindred-template .form input:focus,
+.kindred-template .form textarea:focus,
+.kindred-template .form select:focus {
+  border-color: var(--accent);
+}
+
+.kindred-template .footer {
+  border-color: #253a3224;
+}
+
+@media (max-width: 820px) {
+  .kindred-template .wrap {
+    width: min(100% - 40px, 650px);
+  }
+
+  .kindred-template .nav {
+    height: 72px;
+  }
+
+  .kindred-template .navlinks {
+    gap: 16px;
+    background: #f7f3eb;
+  }
+
+  .kindred-template .hero {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 51px 0 48px;
+  }
+
+  .kindred-template .hero h1 {
+    max-width: 650px;
+    font-size: clamp(52px, 10.2vw, 72px);
+  }
+
+  .kindred-template .art {
+    height: min(410px, 78vw);
+    min-height: 305px;
+  }
+
+  .kindred-template .section {
+    padding-block: 74px;
+  }
+}
+
+@media (max-width: 520px) {
+  .kindred-template .wrap {
+    width: calc(100% - 32px);
+  }
+
+  .kindred-template .brand {
+    max-width: calc(100% - 102px);
+    font-size: 11px;
+    letter-spacing: .015em;
+  }
+
+  .kindred-template .hero {
+    gap: 29px;
+    padding: 44px 0 39px;
+  }
+
+  .kindred-template .hero h1 {
+    margin-block: 19px;
+    font-size: clamp(39px, 10.4vw, 52px);
+    line-height: 1.04;
+  }
+
+  .kindred-template .hero h1 .hero-title-line,
+  .kindred-template .hero h1 em {
+    width: auto;
+    max-width: 100%;
+  }
+
+  .kindred-template .lead {
+    font-size: 13px;
+  }
+
+  .kindred-template .micro {
+    font-size: 8px;
+    line-height: 1.8;
+  }
+
+  .kindred-template .art {
+    height: 300px;
+    min-height: 0;
+    border-radius: 130px 130px 7px 7px;
+  }
+
+  .kindred-template .art::before {
+    inset: 11px;
+    border-radius: 120px 120px 4px 4px;
+  }
+
+  .kindred-template .family-illustration {
+    width: 78%;
+  }
+
+  .kindred-template .art-label {
+    bottom: 21px;
+    left: 22px;
+    max-width: 65%;
+    font-size: 7px;
+  }
+
+  .kindred-template .art-number {
+    right: 22px;
+    bottom: 21px;
+    font-size: 7px;
+  }
+
+  .kindred-template .trust {
+    grid-template-columns: 1fr;
+    gap: 9px;
+    padding-block: 15px;
+  }
+
+  .kindred-template .trust div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    border: 0;
+    font-size: 8px;
+  }
+
+  .kindred-template .trust strong {
+    margin: 0;
+    font-size: 15px;
+  }
+
+  .kindred-template .section {
+    padding-block: 60px;
+  }
+
+  .kindred-template .about {
+    gap: 24px;
+    padding: 18px;
+  }
+
+  .kindred-template .portrait {
+    min-height: 235px;
+  }
+
+  .kindred-template .quote {
+    margin-top: 50px;
+    padding: 56px 8%;
+  }
+
+  .kindred-template .form {
+    padding: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kindred-template *,
+  .kindred-template *::before,
+  .kindred-template *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
